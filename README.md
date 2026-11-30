@@ -1,12 +1,12 @@
 # Emberfall Vale — a survival game
 
-[![Competition](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Rank](https://make.fun/badge/Tenguu0/survival-game-best-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Reward](https://make.fun/badge/Tenguu0/survival-game-best-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Tenguu0/survival-game-best-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Tenguu0/survival-game-best-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 **Emberfall Vale** is a complete, original 2D survival game that plays offline in a desktop browser from its own static files. You are Wren, a forager alone in the vale. Gather by day, keep a fire burning at night, and survive 5 days against the gloomwolves.
 
-- [Play the bounty](https://make.fun/bounty/best-survival-game-20261130-2200) · [Leaderboard](https://make.fun/bounty/best-survival-game-20261130-2200)
+- [Play the bounty](https://make.fun/bounty/best-survival-game-20261130-2200) · [Leaderboard](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard)
 
 ## How to play
 
